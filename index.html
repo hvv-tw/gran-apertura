@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gran Apertura · Este sábado</title>
+  <meta
+    name="description"
+    content="Nuestro sitio web oficial está en preparación. Abrimos nuestras puertas este sábado 26 de diciembre de 2026."
+  />
+  <meta property="og:title" content="Gran Apertura · Este sábado" />
+  <meta
+    property="og:description"
+    content="Estamos preparando cada detalle de nuestro restaurante y nuestro sitio web oficial. Te esperamos este sábado."
+  />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="es_ES" />
+  <meta name="theme-color" content="#161310" />
+
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23161310'/%3E%3Ccircle cx='32' cy='32' r='20' fill='none' stroke='%23c8a97e' stroke-width='2'/%3E%3Cpath d='M32 18v28M22 32h20' stroke='%23c8a97e' stroke-width='1.5' stroke-linecap='round'/%3E%3C/svg%3E"
+  />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="site-header" id="cabecera">
+    <div class="header-inner">
+      <a href="#inicio" class="brand" aria-label="Inicio">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="14" cy="14" r="12" stroke="currentColor" stroke-width="1.2" />
+            <path d="M14 6.5V21.5" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" />
+            <path d="M9.5 14H18.5" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" />
+            <circle cx="14" cy="14" r="2.2" fill="currentColor" />
+          </svg>
+        </span>
+        <span class="brand-text" id="marca-nombre">Gran Apertura</span>
+      </a>
+
+      <nav class="header-nav" aria-label="Navegación principal">
+        <a href="#novedades" class="nav-link">En preparación</a>
+        <a href="#detalles" class="nav-link nav-cta">Detalles</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-media" aria-hidden="true">
+        <img
+          src="./assets/hero.jpg"
+          alt="Mesa preparada a la luz de las velas para la inauguración del restaurante"
+          class="hero-image"
+        />
+        <div class="hero-overlay"></div>
+      </div>
+
+      <div class="hero-content">
+        <p class="eyebrow">
+          <span class="eyebrow-line" aria-hidden="true"></span>
+          <span id="etiqueta-fecha">Sábado · 26 de diciembre de 2026</span>
+          <span class="eyebrow-line" aria-hidden="true"></span>
+        </p>
+
+        <h1 class="hero-title" id="titulo-principal">
+          Abrimos nuestras puertas <em>este sábado</em>
+        </h1>
+
+        <p class="hero-subtitle" id="subtitulo-principal">
+          Estamos terminando de preparar nuestro nuevo sitio web oficial y cuidando cada detalle para recibirte. Muy pronto podrás explorar nuestra carta y reservar tu mesa.
+        </p>
+
+        <div class="countdown-wrapper" id="contenedor-contador" aria-live="polite">
+          <p class="countdown-label" id="etiqueta-contador">Cuenta regresiva para la inauguración</p>
+          <div class="countdown" id="contador" role="timer" aria-label="Tiempo restante para la apertura">
+            <div class="countdown-item">
+              <span class="countdown-value" id="cd-dias">00</span>
+              <span class="countdown-unit">Días</span>
+            </div>
+            <span class="countdown-divider" aria-hidden="true"></span>
+            <div class="countdown-item">
+              <span class="countdown-value" id="cd-horas">00</span>
+              <span class="countdown-unit">Horas</span>
+            </div>
+            <span class="countdown-divider" aria-hidden="true"></span>
+            <div class="countdown-item">
+              <span class="countdown-value" id="cd-minutos">00</span>
+              <span class="countdown-unit">Minutos</span>
+            </div>
+            <span class="countdown-divider" aria-hidden="true"></span>
+            <div class="countdown-item">
+              <span class="countdown-value" id="cd-segundos">00</span>
+              <span class="countdown-unit">Segundos</span>
+            </div>
+          </div>
+
+          <div class="opened-banner" id="mensaje-abierto" hidden>
+            <p class="opened-title">¡Ya abrimos nuestras puertas!</p>
+            <p class="opened-copy">Te esperamos para celebrar juntos este nuevo comienzo. Nuestro sitio web completo estará listo muy pronto.</p>
+          </div>
+        </div>
+
+        <div class="hero-actions">
+          <button type="button" class="btn btn-primary" id="btn-calendario">
+            <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+              <rect x="2.75" y="4.25" width="14.5" height="13" rx="2" stroke="currentColor" stroke-width="1.35" />
+              <path d="M2.75 8.25H17.25M6.75 2.5V5.75M13.25 2.5V5.75" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" />
+            </svg>
+            <span>Agendar fecha</span>
+          </button>
+          <a href="#detalles" class="btn btn-ghost">Ver detalles</a>
+        </div>
+      </div>
+
+      <a href="#novedades" class="scroll-indicator" aria-label="Desplazarse hacia abajo">
+        <span>Descubrir más</span>
+        <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+          <path d="M10 4V15.5M10 15.5L5.5 11M10 15.5L14.5 11" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+      </a>
+    </section>
+
+    <section class="editorial-section" id="novedades">
+      <div class="container editorial-grid">
+        <figure class="editorial-figure reveal">
+          <div class="figure-frame">
+            <img
+              src="./assets/culinary.jpg"
+              alt="Pan artesanal, aceite de oliva y cerámica hechos a mano sobre lino natural"
+              class="editorial-image"
+              loading="lazy"
+            />
+          </div>
+          <figcaption class="figure-caption">
+            <span class="caption-rule" aria-hidden="true"></span>
+            <span id="pie-foto">Preparando nuestro primer capítulo</span>
+          </figcaption>
+        </figure>
+
+        <div class="editorial-content reveal">
+          <p class="section-eyebrow">Sitio en construcción</p>
+          <h2 class="section-title" id="titulo-editorial">
+            Una experiencia hecha <em>a fuego lento</em>
+          </h2>
+          <p class="section-copy" id="texto-editorial">
+            Nuestra página oficial todavía está en desarrollo, pero no queríamos esperar para compartir la buena noticia: este sábado encendemos los fogones y abrimos nuestra mesa por primera vez.
+          </p>
+
+          <ul class="highlights-list">
+            <li class="highlight-item">
+              <span class="highlight-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <circle cx="12" cy="12" r="8.5" stroke="currentColor" stroke-width="1.35" />
+                  <path d="M12 7.5V12L15 13.75" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </span>
+              <div>
+                <h3 class="highlight-title">Apertura oficial</h3>
+                <p class="highlight-desc" id="detalle-fecha-texto">Sábado 26 de diciembre de 2026.</p>
+              </div>
+            </li>
+
+            <li class="highlight-item">
+              <span class="highlight-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path d="M4.5 7.5C4.5 6.4 5.4 5.5 6.5 5.5H17.5C18.6 5.5 19.5 6.4 19.5 7.5V16.5C19.5 17.6 18.6 18.5 17.5 18.5H6.5C5.4 18.5 4.5 17.6 4.5 16.5V7.5Z" stroke="currentColor" stroke-width="1.35" />
+                  <path d="M4.5 9.5H19.5M8.5 13H12.5M8.5 15.75H15.5" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" />
+                </svg>
+              </span>
+              <div>
+                <h3 class="highlight-title">Sitio web en camino</h3>
+                <p class="highlight-desc">Muy pronto encontrarás nuestra carta completa, horarios y reservas en línea.</p>
+              </div>
+            </li>
+
+            <li class="highlight-item">
+              <span class="highlight-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path d="M12 20C16 16.6 18.5 13.3 18.5 9.8C18.5 6.3 15.6 4 12 4C8.4 4 5.5 6.3 5.5 9.8C5.5 13.3 8 16.6 12 20Z" stroke="currentColor" stroke-width="1.35" stroke-linejoin="round" />
+                  <circle cx="12" cy="9.8" r="2.2" stroke="currentColor" stroke-width="1.35" />
+                </svg>
+              </span>
+              <div>
+                <h3 class="highlight-title">Nos vemos muy pronto</h3>
+                <p class="highlight-desc">Guarda esta fecha y compártela con quien quieras disfrutar una gran mesa.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="details-section" id="detalles">
+      <div class="container">
+        <div class="details-header reveal">
+          <p class="section-eyebrow">Información</p>
+          <h2 class="section-title">Te esperamos <em>este sábado</em></h2>
+        </div>
+
+        <div class="info-grid" id="cuadricula-info">
+          <article class="info-card reveal">
+            <p class="info-label">Fecha de inauguración</p>
+            <p class="info-value" id="tarjeta-fecha">Sábado 26 de diciembre</p>
+            <p class="info-note" id="tarjeta-anio">2026</p>
+          </article>
+
+          <article class="info-card reveal" id="tarjeta-horario" hidden>
+            <p class="info-label">Horario</p>
+            <p class="info-value" id="valor-horario"></p>
+            <p class="info-note" id="nota-horario"></p>
+          </article>
+
+          <article class="info-card reveal" id="tarjeta-direccion" hidden>
+            <p class="info-label">Dirección</p>
+            <p class="info-value" id="valor-direccion"></p>
+            <a class="info-link" id="enlace-mapa" href="#" target="_blank" rel="noopener noreferrer" hidden>Ver en el mapa</a>
+          </article>
+
+          <article class="info-card reveal" id="tarjeta-contacto" hidden>
+            <p class="info-label">Contacto</p>
+            <div class="contact-links" id="enlaces-contacto"></div>
+          </article>
+
+          <article class="info-card info-card-accent reveal">
+            <p class="info-label">No te lo pierdas</p>
+            <p class="info-value">Guarda o comparte esta invitación</p>
+            <div class="card-actions">
+              <button type="button" class="text-action" id="btn-calendario-secundario">Añadir al calendario</button>
+              <span class="action-dot" aria-hidden="true">·</span>
+              <button type="button" class="text-action" id="btn-compartir">Compartir enlace</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="footer-mark" aria-hidden="true">
+          <svg viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="14" cy="14" r="12" stroke="currentColor" stroke-width="1.2" />
+            <path d="M14 6.5V21.5" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" />
+            <path d="M9.5 14H18.5" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" />
+            <circle cx="14" cy="14" r="2.2" fill="currentColor" />
+          </svg>
+        </span>
+        <span id="pie-marca">Gran Apertura</span>
+      </div>
+
+      <p class="footer-note">Nuestro sitio web oficial estará disponible muy pronto.</p>
+      <p class="footer-copy" id="pie-copyright">© 2026 · Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <div class="toast" id="aviso" role="status" aria-live="polite" hidden></div>
+
+  <script src="./script.js"></script>
+</body>
+</html>
